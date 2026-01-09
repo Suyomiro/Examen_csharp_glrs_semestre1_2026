@@ -1,0 +1,71 @@
+@model InscriptionApp.Models.Inscription
+
+@{
+    ViewBag.Title = "Créer une Inscription";
+}
+
+<h2>Créer une Inscription</h2>
+
+@using (Html.BeginForm("Create", "Inscription", FormMethod.Post, new { @class = "form-horizontal" }))
+{
+    @Html.AntiForgeryToken()
+
+    <div class="form-group">
+        @Html.LabelFor(model => model.EtudiantId, "Étudiant", new { @class = "control-label col-md-2" })
+        <div class="col-md-10">
+            @Html.DropDownList("EtudiantId", null, "-- Sélectionner un étudiant --", new { @class = "form-control" })
+            @Html.ValidationMessageFor(model => model.EtudiantId, "", new { @class = "text-danger" })
+        </div>
+    </div>
+
+    <div class="form-group">
+        @Html.LabelFor(model => model.ClasseId, "Classe", new { @class = "control-label col-md-2" })
+        <div class="col-md-10">
+            @Html.DropDownList("ClasseId", null, "-- Sélectionner une classe --", new { @class = "form-control" })
+            @Html.ValidationMessageFor(model => model.ClasseId, "", new { @class = "text-danger" })
+        </div>
+    </div>
+
+    <div class="form-group">
+        @Html.LabelFor(model => model.AnnéeScolaireId, "Année Scolaire", new { @class = "control-label col-md-2" })
+        <div class="col-md-10">
+            @Html.DropDownList("AnnéeScolaireId", null, "-- Sélectionner une année --", new { @class = "form-control" })
+            @Html.ValidationMessageFor(model => model.AnnéeScolaireId, "", new { @class = "text-danger" })
+        </div>
+    </div>
+
+    <div class="form-group">
+        @Html.LabelFor(model => model.Date, new { @class = "control-label col-md-2" })
+        <div class="col-md-10">
+            @Html.TextBoxFor(model => model.Date, "{0:yyyy-MM-dd}", new { @class = "form-control", @type = "date" })
+            @Html.ValidationMessageFor(model => model.Date, "", new { @class = "text-danger" })
+        </div>
+    </div>
+
+    <div class="form-group">
+        @Html.LabelFor(model => model.Montant, new { @class = "control-label col-md-2" })
+        <div class="col-md-10">
+            @Html.TextBoxFor(model => model.Montant, new { @class = "form-control", @step = "0.01", @type = "number" })
+            @Html.ValidationMessageFor(model => model.Montant, "", new { @class = "text-danger" })
+        </div>
+    </div>
+
+    <div class="form-group">
+        @Html.LabelFor(model => model.Statut, new { @class = "control-label col-md-2" })
+        <div class="col-md-10">
+            @Html.DropDownList("Statut", null, "-- Sélectionner un statut --", new { @class = "form-control" })
+            @Html.ValidationMessageFor(model => model.Statut, "", new { @class = "text-danger" })
+        </div>
+    </div>
+
+    <div class="form-group">
+        <div class="col-md-offset-2 col-md-10">
+            <button type="submit" class="btn btn-success">Enregistrer</button>
+            @Html.ActionLink("Retour", "Index", null, new { @class = "btn btn-default" })
+        </div>
+    </div>
+}
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryval")
+}

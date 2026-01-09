@@ -1,0 +1,5 @@
+C:\wamp64\www\Exam\obj\Debug\net472\InscriptionApp.csproj.AssemblyReference.cache
+C:\wamp64\www\Exam\obj\Debug\net472\InscriptionApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\wamp64\www\Exam\obj\Debug\net472\InscriptionApp.AssemblyInfoInputs.cache
+C:\wamp64\www\Exam\obj\Debug\net472\InscriptionApp.AssemblyInfo.cs
+C:\wamp64\www\Exam\obj\Debug\net472\InscriptionApp.csproj.CoreCompileInputs.cache

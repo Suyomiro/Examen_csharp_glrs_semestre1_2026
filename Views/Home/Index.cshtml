@@ -1,0 +1,27 @@
+@{
+    ViewBag.Title = "Accueil";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="jumbotron">
+    <h1>Bienvenue!</h1>
+    <p class="lead">Système de Gestion des Inscriptions Scolaires</p>
+</div>
+
+<div class="row">
+    <div class="col-md-4">
+        <h2>Inscriptions</h2>
+        <p>Gérez les inscriptions des étudiants aux classes et années scolaires.</p>
+        <p>@Html.ActionLink("Voir les inscriptions", "Index", "Inscription", null, new { @class = "btn btn-primary" })</p>
+    </div>
+    <div class="col-md-4">
+        <h2>Étudiants</h2>
+        <p>Consultez et gérez la liste des étudiants inscrits dans le système.</p>
+        <p>@Html.ActionLink("Voir les étudiants", "Index", "Etudiant", null, new { @class = "btn btn-primary" })</p>
+    </div>
+    <div class="col-md-4">
+        <h2>Inscriptions par Classe</h2>
+        <p>Listez les inscriptions en filtrant par classe.</p>
+        <p>@Html.ActionLink("Filtrer par classe", "ListerParClasse", "Inscription", null, new { @class = "btn btn-primary" })</p>
+    </div>
+</div>

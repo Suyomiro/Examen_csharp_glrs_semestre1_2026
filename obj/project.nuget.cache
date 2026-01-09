@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "dgSpecHash": "/nwZ9YHxcxQ=",
+  "success": true,
+  "projectFilePath": "C:\\wamp64\\www\\Exam\\InscriptionApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\khali\\.nuget\\packages\\entityframework\\6.4.4\\entityframework.6.4.4.nupkg.sha512",
+    "C:\\Users\\khali\\.nuget\\packages\\microsoft.aspnet.mvc\\5.2.7\\microsoft.aspnet.mvc.5.2.7.nupkg.sha512",
+    "C:\\Users\\khali\\.nuget\\packages\\microsoft.aspnet.razor\\3.2.7\\microsoft.aspnet.razor.3.2.7.nupkg.sha512",
+    "C:\\Users\\khali\\.nuget\\packages\\microsoft.aspnet.webapi.client\\4.0.20505\\microsoft.aspnet.webapi.client.4.0.20505.nupkg.sha512",
+    "C:\\Users\\khali\\.nuget\\packages\\microsoft.aspnet.webapi.core\\4.0.20505\\microsoft.aspnet.webapi.core.4.0.20505.nupkg.sha512",
+    "C:\\Users\\khali\\.nuget\\packages\\microsoft.aspnet.webpages\\3.2.7\\microsoft.aspnet.webpages.3.2.7.nupkg.sha512",
+    "C:\\Users\\khali\\.nuget\\packages\\microsoft.net.http\\2.0.20505\\microsoft.net.http.2.0.20505.nupkg.sha512",
+    "C:\\Users\\khali\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.3\\microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "C:\\Users\\khali\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net472\\1.0.3\\microsoft.netframework.referenceassemblies.net472.1.0.3.nupkg.sha512",
+    "C:\\Users\\khali\\.nuget\\packages\\microsoft.web.infrastructure\\1.0.0\\microsoft.web.infrastructure.1.0.0.nupkg.sha512",
+    "C:\\Users\\khali\\.nuget\\packages\\newtonsoft.json\\4.5.1\\newtonsoft.json.4.5.1.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "InscriptionApp depends on Microsoft.AspNet.WebApi.Core (>= 2.2.29) but Microsoft.AspNet.WebApi.Core 2.2.29 was not found. Microsoft.AspNet.WebApi.Core 4.0.20505 was resolved instead.",
+      "projectPath": "C:\\wamp64\\www\\Exam\\InscriptionApp.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\wamp64\\www\\Exam\\InscriptionApp.csproj",
+      "libraryId": "Microsoft.AspNet.WebApi.Core",
+      "targetGraphs": [
+        ".NETFramework,Version=v4.7.2",
+        ".NETFramework,Version=v4.7.2/win-x86"
+      ]
+    }
+  ]
+}

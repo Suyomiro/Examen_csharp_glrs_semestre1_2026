@@ -1,0 +1,70 @@
+@model InscriptionApp.Models.Inscription
+
+@{
+    ViewBag.Title = "Détails de l'Inscription";
+}
+
+<h2>Détails de l'Inscription</h2>
+
+<div class="form-horizontal">
+    <div class="form-group">
+        <label class="control-label col-md-2">Étudiant</label>
+        <div class="col-md-10">
+            <p class="form-control-static">@Model.Etudiant.Nom @Model.Etudiant.Prenom</p>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label class="control-label col-md-2">Matricule</label>
+        <div class="col-md-10">
+            <p class="form-control-static">@Model.Etudiant.Matricule</p>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label class="control-label col-md-2">Classe</label>
+        <div class="col-md-10">
+            <p class="form-control-static">@Model.Classe.Libelle</p>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label class="control-label col-md-2">Année Scolaire</label>
+        <div class="col-md-10">
+            <p class="form-control-static">@Model.AnnéeScolaire.Libelle</p>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label class="control-label col-md-2">Date</label>
+        <div class="col-md-10">
+            <p class="form-control-static">@Model.Date.ToString("dd/MM/yyyy")</p>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label class="control-label col-md-2">Montant</label>
+        <div class="col-md-10">
+            <p class="form-control-static">@Model.Montant.ToString("C")</p>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label class="control-label col-md-2">Statut</label>
+        <div class="col-md-10">
+            <p class="form-control-static">
+                <span class="label @(Model.Statut == InscriptionApp.Models.Statut.EN_COURS ? "label-info" : "label-success")">
+                    @Model.Statut
+                </span>
+            </p>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <div class="col-md-offset-2 col-md-10">
+            @Html.ActionLink("Modifier", "Edit", new { id = Model.Id }, new { @class = "btn btn-warning" })
+            @Html.ActionLink("Supprimer", "Delete", new { id = Model.Id }, new { @class = "btn btn-danger" })
+            @Html.ActionLink("Retour", "Index", null, new { @class = "btn btn-default" })
+        </div>
+    </div>
+</div>

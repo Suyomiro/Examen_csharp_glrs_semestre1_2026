@@ -1,0 +1,51 @@
+@model InscriptionApp.Models.Inscription
+
+@{
+    ViewBag.Title = "Supprimer l'Inscription";
+}
+
+<h2>Supprimer l'Inscription</h2>
+
+<h3>Êtes-vous sûr de vouloir supprimer cette inscription ?</h3>
+
+<div class="form-horizontal">
+    <div class="form-group">
+        <label class="control-label col-md-2">Étudiant</label>
+        <div class="col-md-10">
+            <p class="form-control-static">@Model.Etudiant.Nom @Model.Etudiant.Prenom</p>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label class="control-label col-md-2">Classe</label>
+        <div class="col-md-10">
+            <p class="form-control-static">@Model.Classe.Libelle</p>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label class="control-label col-md-2">Date</label>
+        <div class="col-md-10">
+            <p class="form-control-static">@Model.Date.ToString("dd/MM/yyyy")</p>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label class="control-label col-md-2">Montant</label>
+        <div class="col-md-10">
+            <p class="form-control-static">@Model.Montant.ToString("C")</p>
+        </div>
+    </div>
+
+    <div class="form-group">
+        <div class="col-md-offset-2 col-md-10">
+            @using (Html.BeginForm("Delete", "Inscription", FormMethod.Post))
+            {
+                @Html.AntiForgeryToken()
+                @Html.HiddenFor(model => model.Id)
+                <button type="submit" class="btn btn-danger">Supprimer</button>
+                @Html.ActionLink("Annuler", "Index", null, new { @class = "btn btn-default" })
+            }
+        </div>
+    </div>
+</div>
